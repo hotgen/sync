@@ -30,14 +30,7 @@ SPA, два таба:
 
 ## Модель данных
 
-### Project
-
-```ts
-type Project = {
-  audio: { filename: string; duration: number; size: number }; // для verify при загрузке
-  tracks: Track[];
-};
-```
+Проект целиком описан в разделе [Хранение](#хранение). Здесь — основные сущности разметки.
 
 ### Track
 
